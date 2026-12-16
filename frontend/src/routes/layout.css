@@ -1,0 +1,46 @@
+@import 'tailwindcss';
+
+/* Black site with white text. `color-scheme` darkens form controls and scrollbars. */
+html {
+	color-scheme: dark;
+	background-color: #000000;
+	color: #ffffff;
+}
+
+/* Main font (Allo, SIL OFL): the variable "friendly" file, roundness fixed at 50. */
+@font-face {
+	font-family: 'Allo';
+	src: url('/fonts/AlloVariableFriendly.woff2') format('woff2');
+	font-weight: 100 900;
+	font-display: swap;
+}
+
+/* Display font (Sporting Grotesque, SIL OFL) for large text such as page titles. */
+@font-face {
+	font-family: 'Sporting Grotesque';
+	src: url('/fonts/Sporting_Grotesque-Regular_web.woff2') format('woff2');
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Sporting Grotesque';
+	src: url('/fonts/Sporting_Grotesque-Bold_web.woff2') format('woff2');
+	font-weight: 700;
+	font-display: swap;
+}
+
+@theme {
+	--font-sans: 'Allo', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Sporting Grotesque', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Dropdowns with our own chevron: the native one sits at different distances from the edge per browser. */
+@utility select-chevron {
+	appearance: none;
+	padding-right: 2.5rem;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 0.875rem center;
+	background-size: 1rem;
+}
